@@ -1,6 +1,5 @@
 # DISEÑO EN CANVAS CON CÓDIGOS JS
-Una aplicación para el reconocimiento de imágenes utilizando la tecnología HTML5,
-consiste en procesar imágenes de una persona identificar los datos de la persona.
+La finalidad de la aplicación es realizar dibujos escribiendo código, esta tratara de divertir, enseñar y sugerir lineas de codigo.
 ***
 ### REQUERIMIENTOS FUNCIONALES:
 * **Compatibilidad:**
