@@ -23,8 +23,17 @@ consiste en procesar imágenes de una persona identificar los datos de la person
   * **Registro en el sistema:**
       El registro será para cualquier usuario que desee formar parte de esta red.
 ***
+
 ### REQUERIMIENTOS NO FUNCIONALES:
-    El sistema será robusto, fiable, fácil de uso, portable, la velocidad de respuesta será de este sistema será rápido, aunque dependerá de la red que el usuario este usando.
+El sistema será robusto, fiable, fácil de uso, portable, la velocidad de respuesta será de este sistema será rápido, aunque dependerá de la red que el usuario este usando.
+
+* **Requerimiento del producto:**
+    Es confiable, ya que será libre de uso. Los usuarios registrados tendrán su propia privacidad y para ello le brindamos seguridad a sus trabajos guardados y sus datos personales.
+* **Requerimiento organizativo:**
+    El proceso del desarrollo de este sistema será acorde a los documentos de casos de uso, otros
+
+* **Requerimiento externo:**
+    Los trabajos que se realizan en este sistema serán libres de visualizar y algunos estarán protegidos por derecho de autoría, los datos de los usuarios registrado no se visualizarán excepto de su nombre, apellido, foto.
 
 ### AUTOR
 _Yordanch Vargas Velasque_
