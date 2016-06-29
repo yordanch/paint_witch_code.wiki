@@ -22,6 +22,7 @@ consiste en procesar imágenes de una persona identificar los datos de la person
       Solo los usuarios registrados podrán acceder y de esta forma visualizar sus trabajos/diseños realizados, pero también puede realizar sus bocetos sin antes haberse logeado.
   * **Registro en el sistema:**
       El registro será para cualquier usuario que desee formar parte de esta red.
+
 ***
 
 ### REQUERIMIENTOS NO FUNCIONALES:
