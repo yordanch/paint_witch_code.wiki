@@ -14,11 +14,11 @@
 > Fig 02. Cuadro de códigos.
 ![panel del codigos](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C7.PNG)
 
- 5.1. permite pre-visualizar el código escrito.
- 5.2. Permite realizar la limpieza del cuadro de códigos.
- 5.3. Muestra una cuadro de ayuda.
- 5.4. Salir del modo de edición por lineas de código.
- 5.5. Permite cambiar de posición al panel de código.
+  5.1. permite pre-visualizar el código escrito.
+  5.2. Permite realizar la limpieza del cuadro de códigos.
+  5.3. Muestra una cuadro de ayuda.
+  5.4. Salir del modo de edición por lineas de código.
+  5.5. Permite cambiar de posición al panel de código.
 
 > Fig 03. Cuadro de códigos 2.
 ![cuadro de código 2](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C8.PNG)
