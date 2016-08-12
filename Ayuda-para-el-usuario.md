@@ -31,3 +31,26 @@
  7. Botón para ingresar al sistema.
  8. Panel de diseño, o lienzo, en ella se realizaran dibujos.
  9. Cuadro de herramientas, en esta version solo se ofrecen realizar trazos con lineas, trazos con círculos aleatorios, agregar una imagen, borrador, cambiar de color a los pinceles, cambiar de tamaño al pincel, y por ultimo el panel de la parte inferior, la barra representa al panel de los colores que se utilizaran en el transcurso del desarrollo del dibujo.
+
+### SELECCIONAR UN COLOR
+> Fig 04. Selección de colores.
+![SELECT COLOR](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C2.PNG)
+
+### INGRESO AL SISTEMA
+> Fig 05. Selección de colores.
+![Login](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C3.PNG)
+
+> Fig 06. Usuario logueado.
+![Ventana de usuario logueado](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C4.PNG)
+
+En esta figura se muestra un ultimo boton que permite visualizar los dibujos realizados y un un segundo boton que permite guardar los dibujos que se estan realizando en ese momento.
+
+> Fig 07. Galeria de imagenes.
+![Galeriao](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C5.PNG)
+
+### SELECCION DE UNA IMAGEN
+> Fig 08. insertar imagen.
+![Imagen](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C10.PNG)
+
+> Fig 09. Imagen insertada.
+![Imagen](https://github.com/yordanch/paint_witch_code/blob/master/drawing-web/Capturas/C11.PNG)
