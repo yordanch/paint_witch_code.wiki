@@ -16,11 +16,19 @@
  * **AJAX:** por sus siglas en inglés Asynchronous JavaScript And XML (JavaScript Asíncrono y XML, en español), es un acrónimo que representa un conjunto de tecnologías destinadas a la programación web. Entre sus tecnología se encuentra: XML, XMLHTTRequest, JavaScript y DOM, HTML y CSS. La utilización de AJAX hace que las consultas de páginas web sean más agradables y más rápidas de tal manera que la experiencia del usuario sea más interesante (Gutiérrez, 2009).
 
 ***
-
+> fig 01: Herramientas
 ![Herramientas de desarrollo](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/assets/logosWeb.png)
 
 # HERRAMIENTAS DE EDICION
- * **SUBLIME TEXT 3:** Sublime Text es un editor de texto y editor de código fuente está escrito en C++ y Python para los plugins.1 Desarrollado originalmente como una extensión de Vim, con el tiempo fue creando una identidad propia, por esto aún conserva un modo de edición tipo vi llamado Vintage mode [es.wikipedia.org](https://es.wikipedia.org/wiki/Sublime_Text), [docs.sublimetext.info](http://docs.sublimetext.info/en/latest/basic_concepts.html)
+ * **SUBLIME TEXT 3:** Sublime Text es un editor de texto y editor de código fuente está escrito en C++ y Python para los plugins.1 Desarrollado originalmente como una extensión de Vim, con el tiempo fue creando una identidad propia, por esto aún conserva un modo de edición tipo vi llamado Vintage mode [es.wikipedia.org](https://es.wikipedia.org/wiki/Sublime_Text), [docs.sublimetext.info](http://docs.sublimetext.info/en/latest/basic_concepts.html), descargable en [www.sublimetext.com](https://www.sublimetext.com/3)
 
 ***
+> fig 02: Sublime text 3
 ![Sublime text 3](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Depe/dibujoDrawW3114.png)
+
+# ABRIR CODIGO:
+Para empezar a editar el codigo es necesario importar a un editor de testos que un programador o desarrollador lo prefiere, pero en este caso lo mas sugerible es **sublime text 3**, tal como se muestra en la figura 02.
+
+***
+Mas informacion se encuetra en este PDF V1 [Manual del desarrollador V1](https://github.com/yordanch/paint_witch_code/blob/master/Documentos/Manual%20de%20programador.pdf)
+***
