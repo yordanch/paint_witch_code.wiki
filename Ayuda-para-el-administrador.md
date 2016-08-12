@@ -25,6 +25,10 @@ Mover el proyecto drawing-web a la carpeta Xammp, que esta ubicado en el dico C:
 > Fig 03. Iniciar sistema
 ![Start](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Admin/C3.PNG)
 
-### 
+### Exportar la base de datos
 > Fig 03. Exportar la base de datos
 ![exportar base de datos](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/export.PNG)
+
+***
+Archivo adjunto en PDF, manual v1,[click aqui](https://github.com/yordanch/paint_witch_code/blob/master/Documentos/Manual%20de%20administrador.pdf)
+***
