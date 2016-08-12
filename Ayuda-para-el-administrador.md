@@ -10,6 +10,21 @@ En este apartado se listaran los trabajos y tareas que el administrador realizar
    * [Xampp](https://www.apachefriends.org/es/index.html)
    * [Wamp](http://www.wampserver.com/en/)
 
-### Generar Backups del sistema.
-> Fig 01. Exportar la base de datos
-![exportyar base de datos](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Admin/C1.PNG)
+### Subir la base de datos
+> Fig 01. Subir DB
+![Importar DB](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Admin/C1.PNG)
+
+### Adecuar el proyecto
+Mover el proyecto drawing-web a la carpeta Xammp, que esta ubicado en el dico C:\xampp\htdocs
+
+### Iniciar los servidores
+> Fig 02. Iniciar servers
+![Start](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Admin/C2.PNG)
+
+### Iniciar el sistema
+> Fig 03. Iniciar sistema
+![Start](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/Admin/C3.PNG)
+
+### 
+> Fig 03. Exportar la base de datos
+![exportar base de datos](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/export.PNG)
