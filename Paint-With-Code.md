@@ -1,3 +1,11 @@
+***
+### Materiales:
+ * [Principal](https://github.com/yordanch/paint_witch_code/wiki)
+ * [Manual de desarrollador](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-desarrollador-V2)
+ * [Manual de administrador](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-el-administrador-V2)
+ * [Manual de usuario](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-el-usuario-V2)
+***
+
 # DISEÑO EN CANVAS CON CÓDIGOS JS
 La finalidad de la aplicación es realizar dibujos escribiendo código, esta tratara de divertir, enseñar y sugerir lineas de codigo.
 ***
