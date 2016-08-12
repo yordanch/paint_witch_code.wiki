@@ -1,6 +1,6 @@
 # MANUAL DE USUARIO
 > Lienzo en la nube
-
+En esta sección se explicara el uso del sistema para los usuarios finales.
 ***
 > Fig 01. Pantalla de presentación.
 ![primera pantalla](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/C1.PNG)
@@ -54,3 +54,8 @@ En esta figura se muestra un ultimo boton que permite visualizar los dibujos rea
 
 > Fig 09. Imagen insertada.
 ![Imagen](https://github.com/yordanch/paint_witch_code/blob/master/Capturas/C11.PNG)
+
+
+***
+Más informacion en este link o manual del usuario V1 [Aqui](https://github.com/yordanch/paint_witch_code/blob/master/Documentos/Manual%20de%20usuario.pdf)
+***
