@@ -4,6 +4,7 @@
  * [Manual de desarrollador](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-desarrollador-V2)
  * [Manual de administrador](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-el-administrador-V2)
  * [Manual de usuario](https://github.com/yordanch/paint_witch_code/wiki/Ayuda-para-el-usuario-V2)
+ * [Galeria](https://github.com/yordanch/paint_witch_code/wiki/Galeria)
 
 ***
 
